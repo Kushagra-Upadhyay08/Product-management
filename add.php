@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
                     <div class="form-group">
-                        <label for="price">Price ($)</label>
+                        <label for="price">Price (₹)</label>
                         <input type="number" name="price" id="price" step="0.01" placeholder="0.00" required>
                     </div>
                     

@@ -57,10 +57,10 @@ try {
                                 <td>
                                     <div style="font-weight: 600;"><?php echo htmlspecialchars($product['name']); ?></div>
                                 </td>
-                                <td>$<?php echo number_format($product['price'], 2); ?></td>
+                                <td>₹<?php echo number_format($product['price'], 2); ?></td>
                                 <td><?php echo $product['quantity']; ?></td>
                                 <td><span class="badge badge-info"><?php echo htmlspecialchars($product['category']); ?></span></td>
-                                <td class="total-price">$<?php echo number_format($totalPrice, 2); ?></td>
+                                <td class="total-price">₹<?php echo number_format($totalPrice, 2); ?></td>
                                 <td style="text-align: right;">
                                     <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
                                         <a href="edit.php?id=<?php echo $product['id']; ?>" class="btn btn-sm btn-edit" title="Edit">
